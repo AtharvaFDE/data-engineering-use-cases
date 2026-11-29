@@ -1,0 +1,5 @@
+alert_id,device_id,temperature,alert_message,alert_time
+1,DEVICE_102,41.39,"WARNING: High Temperature Detected!","2026-11-05 13:06:08"
+2,DEVICE_103,44.68,"WARNING: High Temperature Detected!","2026-11-05 13:06:28"
+3,DEVICE_103,42.5,"WARNING: High Temperature Detected!","2026-11-05 13:06:32"
+4,DEVICE_103,42.94,"WARNING: High Temperature Detected!","2026-11-05 13:06:34"
